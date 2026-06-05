@@ -37,4 +37,4 @@
 
 ## Current Screens
 
-- 아직 등록된 화면 정의가 없습니다.
+- [AI 끝말잇기 MVP 화면](ai-word-chain-mvp-screens.md): 대기방, 게임 진행, 판정 중, AI 정체 투표, 결과 공개 화면 상태입니다.

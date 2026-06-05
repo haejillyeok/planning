@@ -6,6 +6,9 @@
 
 | Date | Decision | Status | Related |
 | --- | --- | --- | --- |
+| 2026-06-05 | [BE-Agent gRPC 통신 방식](2026-06-05-be-agent-grpc.md) | approved | [AI 끝말잇기 MVP](../requirements/ai-word-chain-mvp.md) |
+| 2026-06-05 | [Agent callback 통신 방식](2026-06-05-agent-callback-integration.md) | superseded | [BE-Agent gRPC 통신 방식](2026-06-05-be-agent-grpc.md) |
+| 2026-06-05 | [MVP 서버 책임 분리](2026-06-05-mvp-server-boundaries.md) | approved | [AI 끝말잇기 MVP](../requirements/ai-word-chain-mvp.md) |
 | 2026-06-04 | `planning/`과 `llm-wiki/`를 분리한다. | approved | [LLM Wiki](../../llm-wiki/index.md) |
 
 ## Decision Template

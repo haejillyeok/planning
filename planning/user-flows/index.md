@@ -11,7 +11,7 @@
 
 ## Current Flows
 
-- 아직 등록된 유저플로우가 없습니다.
+- [AI 끝말잇기 MVP 게임](ai-word-chain-mvp-game.md): 익명 5인 끝말잇기 진행 후 AI 정체를 투표하는 첫 사이클 흐름입니다.
 
 ## Template
 

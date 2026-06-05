@@ -38,4 +38,4 @@
 
 ## Current Requirements
 
-- 아직 등록된 요구사항이 없습니다.
+- [AI 끝말잇기 MVP](ai-word-chain-mvp.md): 실제 사용자 4명과 AI 1명이 참여하는 익명 끝말잇기 첫 사이클 요구사항입니다.

@@ -13,4 +13,4 @@
 
 ## Current Concepts
 
-- 아직 등록된 개념이 없습니다.
+- [BE-Agent gRPC 시퀀스](be-agent-grpc-sequences.md): Client-BE 소켓과 BE-Agent gRPC를 분리한 게임 시작, 실제 사용자 턴, AI 턴, 투표 시퀀스 상세.
